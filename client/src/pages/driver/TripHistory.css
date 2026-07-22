@@ -1,0 +1,151 @@
+/* TripHistory.css */
+/* -----------------------------------------------------
+   Styles for the Driver Trip History page – Mana Lorry
+   Theme aligns with driver-dashboard (blue gradient header,
+   white cards, rounded corners, soft shadows, responsive design).
+   Uses CSS variables defined in driver-theme.css:
+   --primary-color, --secondary-color, --card-bg, --card-radius,
+   --shadow-sm, --shadow-md, etc.
+   ----------------------------------------------------- */
+
+/* Hero / Header */
+.trip-history-header {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6); /* deep blue to bright blue */
+  color: #fff;
+  padding: 2rem 0;
+  border-bottom-left-radius: var(--card-radius);
+  border-bottom-right-radius: var(--card-radius);
+  box-shadow: var(--shadow-md);
+}
+
+.trip-history-header .page-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.trip-history-header .subtitle {
+  opacity: 0.9;
+  font-size: 1rem;
+}
+
+/* Summary Cards */
+.summary-card {
+  background: var(--card-bg);
+  border-radius: var(--card-radius);
+  padding: 1.5rem 1rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+}
+.summary-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.summary-card .card-icon {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+.summary-card .card-title {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin: 0;
+  color: #555;
+}
+.summary-card .card-value {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-top: 0.25rem;
+  color: #222;
+}
+
+/* Search / Filter Section */
+.search-filter {
+  background: #f9fafb;
+  padding: 1rem 0;
+}
+
+/* Table */
+.trip-table .table {
+  background: var(--card-bg);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+}
+.trip-table .table thead th {
+  background: #e5e7eb;
+  font-weight: 600;
+}
+
+/* Pagination */
+.pagination .page-link {
+  color: var(--primary-color);
+}
+.pagination .page-item.active .page-link {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #fff;
+}
+
+/* Statistic Cards */
+.stat-card {
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: var(--card-radius);
+  box-shadow: var(--shadow-sm);
+}
+.stat-card .stat-icon {
+  color: var(--primary-color);
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  padding-left: 1.5rem;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0.75rem;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--primary-color);
+  border-radius: 1px;
+}
+.timeline-item {
+  margin-bottom: 1rem;
+}
+.timeline-icon {
+  font-size: 1.2rem;
+}
+
+/* Achievements Badges */
+.badge-card {
+  background: var(--card-bg);
+  border-radius: var(--card-radius);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease;
+}
+.badge-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Export Buttons */
+.export-options .btn {
+  min-width: 140px;
+  margin: 0.25rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .trip-history-header {
+    text-align: center;
+  }
+  .summary-card {
+    margin-bottom: 1rem;
+  }
+}

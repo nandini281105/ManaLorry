@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f8ff;
+}
+
+/* ===========================
+      REGISTER PAGE
+=========================== */
+
+.register-page{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ===========================
+      LEFT SIDE
+=========================== */
+
+.register-left{
+    flex:1;
+    background:linear-gradient(135deg,#0D47A1,#42A5F5);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    padding:50px;
+}
+
+.brand{
+    text-align:center;
+}
+
+.truck-icon{
+    font-size:90px;
+    color:#FFC107;
+    margin-bottom:20px;
+}
+
+.brand h1{
+    font-size:50px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.brand p{
+    font-size:20px;
+    color:#E3F2FD;
+    line-height:35px;
+}
+
+/* ===========================
+      RIGHT SIDE
+=========================== */
+
+.register-right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:white;
+}
+
+.register-card{
+    width:420px;
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+}
+
+.register-card h2{
+    color:#1565C0;
+    margin-bottom:10px;
+}
+
+.register-card p{
+    color:#666;
+    margin-bottom:30px;
+}
+
+/* ===========================
+      INPUT BOX
+=========================== */
+
+.input-box{
+    display:flex;
+    align-items:center;
+    border:1px solid #dce5f5;
+    border-radius:12px;
+    padding:15px;
+    margin-bottom:20px;
+}
+
+.input-box svg{
+    color:#1565C0;
+    margin-right:12px;
+    font-size:18px;
+}
+
+.input-box input{
+    border:none;
+    outline:none;
+    width:100%;
+    font-size:15px;
+}
+
+/* ===========================
+      BUTTON
+=========================== */
+
+.register-card button{
+    width:100%;
+    background:#1565C0;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:12px;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.register-card button:hover{
+    background:#0D47A1;
+    transform:translateY(-2px);
+}
+
+/* ===========================
+      FOOTER LINK
+=========================== */
+
+.forgot{
+    text-align:center;
+    margin-top:20px;
+}
+
+.forgot a{
+    color:#1565C0;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.forgot a:hover{
+    color:#0D47A1;
+}
+
+/* ===========================
+      RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+    .register-page{
+        flex-direction:column;
+    }
+    .register-left{
+        min-height:250px;
+    }
+    .brand h1{
+        font-size:36px;
+    }
+    .brand p{
+        font-size:16px;
+    }
+    .register-card{
+        width:90%;
+        margin:30px 0;
+    }
+}

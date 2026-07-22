@@ -1,0 +1,22 @@
+/* driver-common.css – shared white/blue theme for driver pages */
+:root {
+  --bg-white: #ffffff;
+  --primary-blue: #1565C0;
+  --text-dark: #212529;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: var(--bg-white);
+  color: var(--text-dark);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.page-title {
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  color: var(--primary-blue);
+}

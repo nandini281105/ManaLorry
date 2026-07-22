@@ -1,0 +1,94 @@
+/* driver-theme.css – shared white/blue theme for driver portal */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --bg-light: #F4F8FF; /* page background */
+  --bg-white: #ffffff; /* card/background */
+  --primary-blue: #1565C0;
+  --text-dark: #212529;
+  --sidebar-bg: #0D47A1;
+  --sidebar-width: 270px;
+}
+
+body {
+  background: var(--bg-light);
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-dark);
+}
+
+/* Layout containers */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+  background: var(--sidebar-bg);
+  color: #fff;
+  padding: 30px 20px;
+  box-shadow: 5px 0 20px rgba(0,0,0,.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.main {
+  flex: 1;
+  padding: 30px;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: var(--bg-white);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.05);
+}
+
+.page-title {
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  color: var(--primary-blue);
+}
+
+/* Sidebar menu */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
+.menu li {
+  padding: 12px 18px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .3s;
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 500;
+  color: #dce8ff;
+}
+
+.menu li:hover {
+  background: #1565C0;
+  transform: translateX(6px);
+}
+
+.menu .active {
+  background: #1976D2;
+}
+
+.menu .icon {
+  margin-right: 8px;
+  font-size: 1.2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard { flex-direction: column; }
+  .sidebar { width: 100%; height: auto; }
+}

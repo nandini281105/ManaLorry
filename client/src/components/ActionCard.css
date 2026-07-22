@@ -1,0 +1,17 @@
+.action-card {
+  cursor: pointer;
+  border-radius: 0.75rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background-color: #ffffff;
+}
+
+.action-card:hover,
+.hover-grow:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.action-card svg {
+  font-size: 1.5rem;
+  color: #1976d2;
+}

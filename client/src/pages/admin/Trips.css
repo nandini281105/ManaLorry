@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#F5F8FF;
+}
+
+/* Page */
+
+.trips-page{
+    padding:35px;
+}
+
+/* Header */
+
+.trip-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.trip-header h1{
+    color:#0D47A1;
+    font-size:34px;
+}
+
+.trip-header p{
+    color:#666;
+    margin-top:6px;
+}
+
+/* Add Button */
+
+.add-trip-btn{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    background:#1565C0;
+    color:white;
+    padding:14px 22px;
+    border-radius:10px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.add-trip-btn:hover{
+    background:#0D47A1;
+    transform:translateY(-2px);
+}
+
+/* Search */
+
+.search-box{
+    background:white;
+    padding:15px 20px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+
+.search-box input{
+    border:none;
+    outline:none;
+    width:100%;
+    font-size:16px;
+}
+
+/* Table */
+
+.trip-table{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    overflow-x:auto;
+}
+
+.trip-table table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.trip-table th{
+    background:#1565C0;
+    color:white;
+    padding:16px;
+    text-align:left;
+}
+
+.trip-table td{
+    padding:16px;
+    border-bottom:1px solid #eee;
+}
+
+.trip-table tr:hover{
+    background:#F7FBFF;
+}
+
+/* Status */
+
+.completed,
+.running,
+.pending{
+    padding:7px 14px;
+    border-radius:20px;
+    color:white;
+    font-size:14px;
+    font-weight:600;
+}
+
+.completed{
+    background:#2E7D32;
+}
+
+.running{
+    background:#1565C0;
+}
+
+.pending{
+    background:#F9A825;
+}
+
+/* Buttons */
+
+.view,
+.edit,
+.delete{
+    border:none;
+    color:white;
+    padding:9px 12px;
+    margin-right:8px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.view{
+    background:#1976D2;
+}
+
+.edit{
+    background:#43A047;
+}
+
+.delete{
+    background:#E53935;
+}
+
+.view:hover,
+.edit:hover,
+.delete:hover{
+    transform:scale(1.1);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.trip-header{
+    flex-direction:column;
+    gap:20px;
+    align-items:flex-start;
+}
+
+.trip-table{
+    overflow-x:auto;
+}
+
+}

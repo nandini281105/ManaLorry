@@ -1,0 +1,284 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f8ff;
+}
+
+/* ===========================
+        PAGE
+=========================== */
+
+.drivers-page{
+    padding:30px;
+}
+
+/* ===========================
+        HEADER
+=========================== */
+
+.drivers-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:linear-gradient(135deg,#0d47a1,#42a5f5);
+    color:#fff;
+    border-radius:20px;
+    padding:35px;
+    margin-bottom:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.page-tag{
+    display:inline-block;
+    background:rgba(255,255,255,.2);
+    padding:8px 18px;
+    border-radius:30px;
+    margin-bottom:15px;
+    font-size:13px;
+    letter-spacing:1px;
+}
+
+.drivers-header h1{
+    font-size:38px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.drivers-header p{
+    color:#eaf2ff;
+    width:450px;
+    line-height:28px;
+}
+
+/* ===========================
+      ADD BUTTON
+=========================== */
+
+.add-driver-btn{
+    text-decoration:none;
+    background:#fff;
+    color:#1565c0;
+    padding:15px 28px;
+    border-radius:12px;
+    font-weight:600;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    transition:.3s;
+}
+
+.add-driver-btn:hover{
+    transform:translateY(-3px);
+    background:#ffc107;
+    color:#000;
+}
+
+/* ===========================
+        SEARCH
+=========================== */
+
+.search-card{
+    background:#fff;
+    padding:20px;
+    border-radius:18px;
+    margin-bottom:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.search-box{
+    display:flex;
+    align-items:center;
+    background:#f6f9ff;
+    border-radius:12px;
+    padding:14px 18px;
+}
+
+.search-icon{
+    color:#1565c0;
+    margin-right:12px;
+    font-size:18px;
+}
+
+.search-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    font-size:15px;
+}
+
+/* ===========================
+        TABLE
+=========================== */
+
+.table-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#1565c0;
+    color:#fff;
+}
+
+th{
+    padding:18px;
+    text-align:left;
+    font-weight:600;
+}
+
+td{
+    padding:20px;
+    border-bottom:1px solid #eef2f8;
+}
+
+tbody tr:hover{
+    background:#f8fbff;
+}
+
+/* ===========================
+      DRIVER INFO
+=========================== */
+
+.driver-info{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.driver-avatar{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:#1565c0;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+    font-weight:700;
+}
+
+.driver-info h4{
+    margin-bottom:4px;
+    color:#0d47a1;
+}
+
+.driver-info small{
+    color:#777;
+}
+
+.table-icon{
+    margin-right:8px;
+    color:#1565c0;
+}
+
+/* ===========================
+        STATUS
+=========================== */
+
+.status{
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.active{
+    background:#e8f5e9;
+    color:#2e7d32;
+}
+
+.inactive{
+    background:#ffebee;
+    color:#d32f2f;
+}
+
+/* ===========================
+        BUTTONS
+=========================== */
+
+.edit-btn,
+.delete-btn{
+    border:none;
+    width:42px;
+    height:42px;
+    border-radius:10px;
+    cursor:pointer;
+    color:#fff;
+    margin-right:8px;
+    transition:.3s;
+}
+
+.edit-btn{
+    background:#f9a825;
+}
+
+.edit-btn:hover{
+    transform:translateY(-3px);
+}
+
+.delete-btn{
+    background:#e53935;
+}
+
+.delete-btn:hover{
+    transform:translateY(-3px);
+}
+
+/* ===========================
+      RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+.drivers-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:20px;
+}
+
+.drivers-header p{
+    width:100%;
+}
+
+table{
+    min-width:700px;
+}
+
+.table-card{
+    overflow:auto;
+}
+
+}
+
+@media(max-width:600px){
+
+.drivers-page{
+    padding:15px;
+}
+
+.drivers-header{
+    padding:25px;
+}
+
+.drivers-header h1{
+    font-size:28px;
+}
+
+}

@@ -1,0 +1,44 @@
+.cleaner-navbar {
+  background: rgba(255, 255, 255, 0.8) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(226, 232, 240, 0.8) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04) !important;
+  border-radius: 20px !important;
+  padding: 16px 24px !important;
+  margin-bottom: 30px !important;
+  transition: all 0.3s ease;
+}
+
+.cleaner-navbar h4 {
+  color: #0f172a !important;
+  margin: 0;
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -0.5px;
+}
+
+/* User pill in navbar */
+.cleaner-navbar .bg-light {
+  background-color: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  padding: 8px 16px !important;
+  border-radius: 9999px !important;
+  transition: all 0.2s ease;
+}
+.cleaner-navbar .bg-light:hover {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Logout button in navbar */
+.cleaner-navbar .btn-sm {
+  font-weight: 600;
+  transition: all 0.2s ease;
+  padding: 8px 16px !important;
+  border-radius: 9999px !important;
+}
+.cleaner-navbar .btn-sm:hover {
+  background-color: rgba(239, 68, 68, 0.08) !important;
+  color: #ef4444 !important;
+}

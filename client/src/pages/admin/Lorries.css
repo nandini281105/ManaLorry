@@ -1,0 +1,245 @@
+/* ==========================
+   Lorries Page
+========================== */
+
+.lorries-page {
+  padding: 30px;
+  background: #f4f7fc;
+  min-height: 100vh;
+}
+
+/* ==========================
+   Hero Section
+========================== */
+
+.hero-section {
+  background: linear-gradient(135deg, #1d4ed8, #4ea5ff);
+  color: white;
+  border-radius: 28px;
+  padding: 40px 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.12);
+}
+
+.hero-tag {
+  background: rgba(255,255,255,.18);
+  padding: 10px 22px;
+  border-radius: 25px;
+  display: inline-block;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.hero-section h1 {
+  font-size: 55px;
+  margin-bottom: 12px;
+}
+
+.hero-section p {
+  font-size: 20px;
+  opacity: .95;
+}
+
+.add-btn {
+  background: white;
+  color: #1565c0;
+  border: none;
+  padding: 18px 30px;
+  border-radius: 18px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: .3s;
+}
+
+.add-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0,0,0,.18);
+}
+
+/* ==========================
+   Search Box
+========================== */
+
+.search-box {
+  background: white;
+  padding: 18px 22px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 35px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.search-icon {
+  color: #1565c0;
+  font-size: 22px;
+  margin-right: 15px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  font-size: 18px;
+  width: 100%;
+}
+
+/* ==========================
+   Table Card
+========================== */
+
+.table-card {
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+.lorry-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.lorry-table thead {
+  background: #1565c0;
+  color: white;
+}
+
+.lorry-table th {
+  padding: 22px;
+  font-size: 18px;
+  text-align: left;
+}
+
+.lorry-table td {
+  padding: 22px;
+  border-bottom: 1px solid #edf2f7;
+}
+
+/* ==========================
+   Vehicle Info
+========================== */
+
+.vehicle-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.vehicle-icon {
+  width: 55px;
+  height: 55px;
+  background: #1565c0;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+}
+
+.vehicle-info h4 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 22px;
+}
+
+.vehicle-info span {
+  color: gray;
+  font-size: 14px;
+}
+
+/* ==========================
+   Status
+========================== */
+
+.status {
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status.available {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status.running {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.status.maintenance {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.edit-btn,
+.delete-btn {
+  width: 52px;
+  height: 52px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  color: white;
+  font-size: 18px;
+  margin-right: 10px;
+  transition: .3s;
+}
+
+.edit-btn {
+  background: #22c55e;
+}
+
+.edit-btn:hover {
+  background: #16a34a;
+}
+
+.delete-btn {
+  background: #ef4444;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* ==========================
+   Hover
+========================== */
+
+.lorry-table tbody tr:hover {
+  background: #f8fbff;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:900px){
+
+.hero-section{
+    flex-direction:column;
+    text-align:center;
+    gap:25px;
+}
+
+.hero-section h1{
+    font-size:38px;
+}
+
+.table-card{
+    overflow-x:auto;
+}
+
+}

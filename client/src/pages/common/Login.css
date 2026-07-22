@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f8ff;
+}
+
+/* ===========================
+      LOGIN PAGE
+=========================== */
+
+.login-page{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ===========================
+      LEFT SIDE
+=========================== */
+
+.login-left{
+    flex:1;
+    background:linear-gradient(135deg,#0D47A1,#42A5F5);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    padding:50px;
+}
+
+.brand{
+    text-align:center;
+}
+
+.truck-icon{
+    font-size:90px;
+    color:#FFC107;
+    margin-bottom:20px;
+}
+
+.brand h1{
+    font-size:50px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.brand p{
+    font-size:20px;
+    color:#E3F2FD;
+    line-height:35px;
+}
+
+/* ===========================
+      RIGHT SIDE
+=========================== */
+
+.login-right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:white;
+}
+
+.login-card{
+    width:420px;
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+}
+
+.login-card h2{
+    color:#1565C0;
+    margin-bottom:10px;
+}
+
+.login-card p{
+    color:#666;
+    margin-bottom:30px;
+}
+
+/* ===========================
+      INPUT BOX
+=========================== */
+
+.input-box{
+    display:flex;
+    align-items:center;
+    border:1px solid #dce5f5;
+    border-radius:12px;
+    padding:15px;
+    margin-bottom:20px;
+}
+
+.input-box svg{
+    color:#1565C0;
+    margin-right:12px;
+    font-size:18px;
+}
+
+.input-box input{
+    border:none;
+    outline:none;
+    width:100%;
+    font-size:15px;
+}
+
+/* ===========================
+      BUTTON
+=========================== */
+
+.login-card button{
+    width:100%;
+    background:#1565C0;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:12px;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-card button:hover{
+    background:#0D47A1;
+    transform:translateY(-2px);
+}
+
+/* ===========================
+      FORGOT
+=========================== */
+
+.forgot{
+    text-align:center;
+    margin-top:20px;
+}
+
+.forgot a{
+    color:#1565C0;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.forgot a:hover{
+    color:#0D47A1;
+}
+
+/* ===========================
+      RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+.login-page{
+    flex-direction:column;
+}
+
+.login-left{
+    min-height:250px;
+}
+
+.brand h1{
+    font-size:36px;
+}
+
+.brand p{
+    font-size:16px;
+}
+
+.login-card{
+    width:90%;
+    margin:30px 0;
+}
+
+}

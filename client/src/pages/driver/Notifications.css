@@ -1,0 +1,29 @@
+/* Notifications.css */
+/* Styling for the driver notifications page */
+.notifications-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: var(--bg-dark, #1a1a1a);
+  color: var(--text-light, #f5f5f5);
+  border-radius: 8px;
+}
+
+.page-title {
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  color: var(--primary, #0d6efd);
+}
+
+.table-primary {
+  background-color: var(--highlight, rgba(13, 110, 253, 0.1)) !important;
+}
+
+button {
+  background-color: var(--primary, #0d6efd);
+  border: none;
+}
+
+button:hover {
+  background-color: var(--primary-dark, #0a58ca);
+}

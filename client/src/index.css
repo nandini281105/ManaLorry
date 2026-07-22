@@ -1,0 +1,224 @@
+/* ===== GLOBAL HIGH-CONTRAST BLACK TEXT SYSTEM ===== */
+:root {
+  --global-text-color: #000000;
+  --global-bg-color: #f1f5f9;
+}
+
+body, html {
+  background-color: #f1f5f9 !important;
+  color: #000000 !important;
+  font-family: 'Poppins', 'Inter', system-ui, -apple-system, sans-serif !important;
+}
+
+/* Force all text, headers, paragraphs, spans, labels, inputs, tables, buttons to high-contrast black */
+p, span, h1, h2, h3, h4, h5, h6, label, div, td, th, strong, b, small, li, .card-title, .page-title, .action-title {
+  color: #000000 !important;
+}
+
+/* Form Inputs & Selects */
+input, select, textarea, .form-control, .form-select {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+  border: 2px solid #94a3b8 !important;
+  font-weight: 600 !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #475569 !important;
+}
+
+/* Cards & Surface Containers */
+.card, .table-card, .dashboard-card, .info-card, .action-card, .hero-section, .assigned-trip-card, .recent-activity, .maintenance-reports, .cleaner-navbar {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06) !important;
+}
+
+/* Text Muted & Subtitles */
+.text-muted, .text-secondary, .logo-subtitle, .logo-sub, .cleaner-sidebar__brand-sub {
+  color: #1e293b !important;
+  font-weight: 600 !important;
+}
+
+/* Button Exceptions for filled colored buttons */
+.btn-primary, .btn-primary * {
+  color: #ffffff !important;
+}
+.btn-success, .btn-success * {
+  color: #ffffff !important;
+}
+.btn-danger, .btn-danger * {
+  color: #ffffff !important;
+}
+
+/* ===== CLEANER PORTAL STYLING (MATCHING DRIVER & ADMIN PORTALS) ===== */
+/* Targets all elements within cleaner portal wrappers */
+[class^="cleaner-"],
+[class*=" cleaner-"] {
+  background: #f4f7fc !important;
+  color: #333333 !important;
+  font-family: 'Poppins', sans-serif !important;
+  min-height: 100vh;
+}
+
+/* Page Headers/Banners (matching .driver-header/.driver-form-header) */
+[class^="cleaner-"] .hero-section,
+[class*=" cleaner-"] .hero-section {
+  background: linear-gradient(135deg, #003366, #0059b3, #007BFF) !important;
+  border-radius: 25px !important;
+  padding: 35px !important;
+  color: white !important;
+  border: none !important;
+  position: relative !important;
+  overflow: hidden !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Decorative background circles for headers */
+[class^="cleaner-"] .hero-section::before,
+[class*=" cleaner-"] .hero-section::before {
+  content: "" !important;
+  position: absolute !important;
+  width: 250px !important;
+  height: 250px !important;
+  border-radius: 50% !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  top: -100px !important;
+  right: -80px !important;
+  z-index: 1 !important;
+}
+
+/* Ensure header content is on top of circles */
+[class^="cleaner-"] .hero-section > *,
+[class*=" cleaner-"] .hero-section > * {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+/* Global cleaner text adjustments to match light/dark styling */
+[class^="cleaner-"] p, [class^="cleaner-"] span, [class^="cleaner-"] label, [class^="cleaner-"] div, [class^="cleaner-"] td, [class^="cleaner-"] th, [class^="cleaner-"] strong, [class^="cleaner-"] b, [class^="cleaner-"] small, [class^="cleaner-"] li, [class^="cleaner-"] .card-title, [class^="cleaner-"] .page-title, [class^="cleaner-"] .action-title,
+[class*=" cleaner-"] p, [class*=" cleaner-"] span, [class*=" cleaner-"] label, [class*=" cleaner-"] div, [class*=" cleaner-"] td, [class*=" cleaner-"] th, [class*=" cleaner-"] strong, [class*=" cleaner-"] b, [class*=" cleaner-"] small, [class*=" cleaner-"] li, [class*=" cleaner-"] .card-title, [class*=" cleaner-"] .page-title, [class*=" cleaner-"] .action-title {
+  color: #333333 !important;
+}
+
+/* White elements in hero banner must stay white */
+[class^="cleaner-"] .hero-section p, [class^="cleaner-"] .hero-section span, [class^="cleaner-"] .hero-section h1, [class^="cleaner-"] .hero-section h2, [class^="cleaner-"] .hero-section h3, [class^="cleaner-"] .hero-section h4, [class^="cleaner-"] .hero-section h5, [class^="cleaner-"] .hero-section h6, [class^="cleaner-"] .hero-section strong, [class^="cleaner-"] .hero-section b, [class^="cleaner-"] .hero-section small,
+[class*=" cleaner-"] .hero-section p, [class*=" cleaner-"] .hero-section span, [class*=" cleaner-"] .hero-section h1, [class*=" cleaner-"] .hero-section h2, [class*=" cleaner-"] .hero-section h3, [class*=" cleaner-"] .hero-section h4, [class*=" cleaner-"] .hero-section h5, [class*=" cleaner-"] .hero-section h6, [class*=" cleaner-"] .hero-section strong, [class*=" cleaner-"] .hero-section b, [class*=" cleaner-"] .hero-section small {
+  color: #ffffff !important;
+}
+
+/* Headings in cleaner portal (matching admin.css color #003366) */
+[class^="cleaner-"] h1, [class^="cleaner-"] h2, [class^="cleaner-"] h3, [class^="cleaner-"] h4, [class^="cleaner-"] h5, [class^="cleaner-"] h6,
+[class*=" cleaner-"] h1, [class*=" cleaner-"] h2, [class*=" cleaner-"] h3, [class*=" cleaner-"] h4, [class*=" cleaner-"] h5, [class*=" cleaner-"] h6 {
+  color: #003366 !important;
+  font-weight: 700 !important;
+}
+
+/* Cards & Surface Containers inside cleaner portal (matching admin.css cards) */
+[class^="cleaner-"] .card, [class^="cleaner-"] .table-card, [class^="cleaner-"] .dashboard-card, [class^="cleaner-"] .info-card, [class^="cleaner-"] .action-card, [class^="cleaner-"] .assigned-trip-card, [class^="cleaner-"] .recent-activity, [class^="cleaner-"] .maintenance-reports, [class^="cleaner-"] .cleaner-navbar,
+[class*=" cleaner-"] .card, [class*=" cleaner-"] .table-card, [class*=" cleaner-"] .dashboard-card, [class*=" cleaner-"] .info-card, [class*=" cleaner-"] .action-card, [class*=" cleaner-"] .assigned-trip-card, [class*=" cleaner-"] .recent-activity, [class*=" cleaner-"] .maintenance-reports, [class*=" cleaner-"] .cleaner-navbar {
+  background: #ffffff !important;
+  border: none !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08) !important;
+  border-radius: 18px !important;
+  color: #333333 !important;
+}
+
+/* Hover effects (matching dashboard-card hover) */
+[class^="cleaner-"] .action-card:hover, [class*=" cleaner-"] .action-card:hover,
+[class^="cleaner-"] .info-card:hover, [class*=" cleaner-"] .info-card:hover,
+[class^="cleaner-"] .dashboard-card:hover, [class*=" cleaner-"] .dashboard-card:hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12) !important;
+  transition: .3s !important;
+}
+
+/* Form Inputs & Selects (matching driver-form-card inputs) */
+[class^="cleaner-"] input, [class^="cleaner-"] select, [class^="cleaner-"] textarea, [class^="cleaner-"] .form-control, [class^="cleaner-"] .form-select,
+[class*=" cleaner-"] input, [class*=" cleaner-"] select, [class*=" cleaner-"] textarea, [class*=" cleaner-"] .form-control, [class*=" cleaner-"] .form-select {
+  height: 50px !important;
+  border-radius: 12px !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #333333 !important;
+  font-weight: 500 !important;
+}
+
+[class^="cleaner-"] input:focus, [class^="cleaner-"] select:focus, [class^="cleaner-"] textarea:focus, [class^="cleaner-"] .form-control:focus, [class^="cleaner-"] .form-select:focus,
+[class*=" cleaner-"] input:focus, [class*=" cleaner-"] select:focus, [class*=" cleaner-"] textarea:focus, [class*=" cleaner-"] .form-control:focus, [class*=" cleaner-"] .form-select:focus {
+  border-color: #0d6efd !important;
+  box-shadow: 0 0 10px rgba(13, 110, 253, 0.2) !important;
+}
+
+/* Text Muted & Secondary */
+[class^="cleaner-"] .text-muted, [class^="cleaner-"] .text-secondary, [class^="cleaner-"] .logo-subtitle, [class^="cleaner-"] .logo-sub, [class^="cleaner-"] .cleaner-sidebar__brand-sub,
+[class*=" cleaner-"] .text-muted, [class*=" cleaner-"] .text-secondary, [class*=" cleaner-"] .logo-subtitle, [class*=" cleaner-"] .logo-sub, [class*=" cleaner-"] .cleaner-sidebar__brand-sub {
+  color: #6c757d !important;
+}
+
+/* Table overrides (matching admin table layout) */
+[class^="cleaner-"] .table th,
+[class*=" cleaner-"] .table th {
+  background: #0d47a1 !important;
+  color: #ffffff !important;
+  padding: 15px !important;
+}
+
+[class^="cleaner-"] .table td,
+[class*=" cleaner-"] .table td {
+  border-bottom: 1px solid #eef2f6 !important;
+  color: #333333 !important;
+  vertical-align: middle !important;
+}
+
+/* Primary buttons (matching .btn-save / admin primary button styles) */
+[class^="cleaner-"] .btn-primary,
+[class*=" cleaner-"] .btn-primary {
+  background: linear-gradient(135deg, #0d6efd, #0059b3) !important;
+  border: none !important;
+  padding: 12px 30px !important;
+  border-radius: 40px !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+[class^="cleaner-"] .btn-primary:hover,
+[class*=" cleaner-"] .btn-primary:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3) !important;
+}
+
+/* Sidebar Specific Exceptions to prevent override of Sidebar styles */
+.cleaner-sidebar {
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 60%, #0f172a 100%) !important;
+}
+.cleaner-sidebar * {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+.cleaner-sidebar__user {
+  background: rgba(56, 189, 248, 0.08) !important;
+  border: 1px solid rgba(56, 189, 248, 0.15) !important;
+}
+.cleaner-sidebar__avatar {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9) !important;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.4) !important;
+}
+.cleaner-sidebar__link--active {
+  background: rgba(56, 189, 248, 0.15) !important;
+  color: #38bdf8 !important;
+}
+.cleaner-sidebar__logout {
+  background: rgba(239, 68, 68, 0.1) !important;
+  border: 1px solid rgba(239, 68, 68, 0.2) !important;
+  color: #f87171 !important;
+}
+.cleaner-sidebar__logout:hover {
+  background: rgba(239, 68, 68, 0.2) !important;
+  color: #fca5a5 !important;
+}
+
+
+

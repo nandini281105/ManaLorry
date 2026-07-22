@@ -1,0 +1,27 @@
+/* Shared white/blue theme for driver pages */
+@import "./driver-common.css";
+
+.page-title {
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  color: var(--primary-blue);
+}
+
+.dashboard-page,
+.expenses-page,
+.fuelentry-page,
+.mytrips-page,
+.notifications-page,
+.profile-page,
+.settings-page,
+.tripdetails-page,
+.triphistory-page,
+.vehicleinspection-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: var(--bg-white);
+  color: var(--text-dark);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}

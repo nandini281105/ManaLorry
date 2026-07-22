@@ -1,0 +1,79 @@
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background: linear-gradient(180deg, #0d47a1, #1976d2);
+  position: fixed;
+  left: 0;
+  top: 0;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.logo h2 {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.logo-subtitle {
+  color: rgba(255,255,255,.8) !important;
+}
+
+.menu {
+  list-style: none;
+  padding: 20px 0;
+  margin: 0;
+  flex: 1;
+}
+
+.menu li {
+  margin: 8px 15px;
+}
+
+.menu li a {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: white;
+  text-decoration: none;
+  padding: 14px 18px;
+  border-radius: 10px;
+  transition: .3s;
+}
+
+.menu li a:hover {
+  background: rgba(255,255,255,.18);
+}
+
+.menu li.active a {
+  background: white;
+  color: #1565c0;
+  font-weight: bold;
+}
+
+.admin-profile {
+  color: white;
+}
+
+.logout {
+  padding: 15px;
+}
+
+.logout a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  text-decoration: none;
+  padding: 14px;
+  border-radius: 10px;
+}
+
+.logout a:hover {
+  background: #ef5350;
+}

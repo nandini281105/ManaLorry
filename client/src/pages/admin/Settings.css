@@ -1,0 +1,46 @@
+.settings-page {
+  font-family: 'Poppins', sans-serif;
+}
+
+.settings-page h4 {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.settings-page label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #495057;
+}
+
+.settings-page input,
+.settings-page textarea {
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.settings-page input:focus,
+.settings-page textarea:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.1);
+}
+
+.settings-page input:disabled {
+  background-color: #f8f9fa;
+  color: #6c757d;
+  cursor: not-allowed;
+}
+
+.settings-page .btn {
+  padding: 12px;
+  font-weight: 600;
+  border-radius: 12px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.settings-page .btn:hover {
+  transform: translateY(-2px);
+}

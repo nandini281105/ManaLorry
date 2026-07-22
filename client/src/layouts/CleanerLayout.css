@@ -1,0 +1,174 @@
+/* ===== CLEANER PORTAL GLOBAL DESIGN SYSTEM - HIGH CONTRAST BLACK TEXT ===== */
+.cleaner-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f1f5f9;
+  color: #000000 !important;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.cleaner-layout__content {
+  flex: 1;
+  overflow-y: auto;
+  background: #f1f5f9;
+  padding: 1.5rem;
+  color: #000000 !important;
+}
+
+/* Ensure top-level cleaner page containers inherit light clean layout & black text */
+.cleaner-assigned-trips,
+.cleaner-vehicle-cleaning,
+.cleaner-loading-unloading,
+.cleaner-notifications,
+.cleaner-profile,
+.cleaner-settings,
+.cleaner-dashboard {
+  min-height: 100vh;
+  background: #f1f5f9 !important;
+  color: #000000 !important;
+}
+
+/* Force ALL text, headings, spans, paragraphs, labels, small text across the cleaner portal to BLACK */
+.cleaner-layout *,
+.cleaner-assigned-trips *,
+.cleaner-vehicle-cleaning *,
+.cleaner-loading-unloading *,
+.cleaner-notifications *,
+.cleaner-profile *,
+.cleaner-settings *,
+.cleaner-dashboard * {
+  color: #000000 !important;
+}
+
+/* Exception for buttons and badges where contrast requires specific button text color */
+.btn-primary, .btn-primary * {
+  color: #ffffff !important;
+}
+.btn-danger, .btn-danger * {
+  color: #ffffff !important;
+}
+.btn-success, .btn-success * {
+  color: #ffffff !important;
+}
+
+/* Clean White High-Contrast Cards */
+.cleaner-layout .card,
+.cleaner-assigned-trips .card,
+.cleaner-vehicle-cleaning .card,
+.cleaner-loading-unloading .card,
+.cleaner-notifications .card,
+.cleaner-profile .card,
+.cleaner-settings .card,
+.cleaner-dashboard .card,
+.hero-section,
+.assigned-trip-card,
+.recent-activity,
+.maintenance-reports {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08) !important;
+  border-radius: 16px !important;
+  color: #000000 !important;
+}
+
+/* Headings and Titles */
+h1, h2, h3, h4, h5, h6,
+.card-title, .page-title, .action-title {
+  color: #000000 !important;
+  font-weight: 700 !important;
+}
+
+p, span, small, label, strong, b, div, td, th {
+  color: #000000 !important;
+}
+
+.text-muted, .text-secondary {
+  color: #1e293b !important;
+  font-weight: 500;
+}
+
+/* Inputs & Form Controls */
+.form-control,
+.form-select {
+  background: #ffffff !important;
+  border: 2px solid #94a3b8 !important;
+  color: #000000 !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+
+.form-control::placeholder {
+  color: #475569 !important;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #0284c7 !important;
+  box-shadow: 0 0 8px rgba(2, 132, 199, 0.3) !important;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #0284c7 !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3) !important;
+}
+
+.btn-outline-primary {
+  background: #f0f9ff !important;
+  border: 2px solid #0284c7 !important;
+  color: #0284c7 !important;
+  font-weight: 700 !important;
+  border-radius: 10px !important;
+}
+
+.btn-outline-primary * {
+  color: #0284c7 !important;
+}
+
+.btn-success {
+  background: #16a34a !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  border-radius: 10px !important;
+}
+
+.btn-danger {
+  background: #dc2626 !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  border-radius: 10px !important;
+}
+
+/* Tables */
+.table {
+  color: #000000 !important;
+  background: #ffffff !important;
+}
+
+.table th, .table td {
+  border-color: #e2e8f0 !important;
+  color: #000000 !important;
+}
+
+.table thead th {
+  background: #e2e8f0 !important;
+  color: #000000 !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+.table-hover tbody tr:hover {
+  background: #f1f5f9 !important;
+}
+
+/* Badges */
+.badge {
+  font-weight: 700 !important;
+}

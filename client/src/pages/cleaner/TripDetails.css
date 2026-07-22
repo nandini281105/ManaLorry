@@ -1,0 +1,14 @@
+.map-placeholder {
+  border: 2px dashed #cbd5e1;
+  background: #f8fafc;
+  border-radius: 14px;
+  color: #64748b;
+}
+
+.cleaner-trip-details .card {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 16px !important;
+  color: #1e293b;
+}
+

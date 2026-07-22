@@ -1,0 +1,37 @@
+.timeline {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 0.5rem;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #e0e0e0;
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.25rem;
+  top: 0.35rem;
+  width: 0.65rem;
+  height: 0.65rem;
+  background: #0d47a1;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px #e3f2fd;
+}
+
+.timeline-content {
+  background-color: #f8f9fa;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+}

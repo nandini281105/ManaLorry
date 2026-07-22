@@ -1,0 +1,64 @@
+name: Production Deployment
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '20'
+
+      - name: Install client dependencies
+        working-directory: ./client
+        run: npm ci
+
+      - name: Install server dependencies
+        working-directory: ./server
+        run: npm ci
+
+      - name: Lint code
+        working-directory: ./client
+        run: npm run lint || echo "No lint script, skipping"
+
+      - name: Build client
+        working-directory: ./client
+        run: npm run build
+
+      - name: Build Docker images
+        run: |
+          docker build -t myregistry.com/mani-lorry-client:latest -f ./client/Dockerfile ./client
+          docker build -t myregistry.com/mani-lorry-server:latest -f ./server/Dockerfile ./server
+
+      - name: Push Docker images
+        run: |
+          echo "$DOCKER_PASSWORD" | docker login myregistry.com -u "$DOCKER_USERNAME" --password-stdin
+          docker push myregistry.com/mani-lorry-client:latest
+          docker push myregistry.com/mani-lorry-server:latest
+        env:
+          DOCKER_USERNAME: ${{ secrets.DOCKER_USERNAME }}
+          DOCKER_PASSWORD: ${{ secrets.DOCKER_PASSWORD }}
+
+      - name: Deploy to production server
+        uses: appleboy/ssh-action@v0.1.10
+        with:
+          host: ${{ secrets.PROD_SSH_HOST }}
+          username: ${{ secrets.PROD_SSH_USER }}
+          key: ${{ secrets.PROD_SSH_KEY }}
+          script: |
+            cd /opt/mani-lorry
+            git pull origin main
+            docker compose -f docker-compose.production.yml up -d --build
+
+      - name: Run production smoke test
+        run: |
+          chmod +x ./scripts/production-smoke-test.sh
+          ./scripts/production-smoke-test.sh

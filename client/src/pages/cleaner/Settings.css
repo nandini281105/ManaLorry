@@ -1,0 +1,12 @@
+.cleaner-settings .card {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 16px !important;
+  color: #1e293b;
+}
+
+.cleaner-settings .card h5 {
+  color: #1e3a8a !important;
+  font-weight: 600;
+}
+

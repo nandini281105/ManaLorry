@@ -1,0 +1,23 @@
+.driver-sidebar {
+  height: 100vh;
+  background: #212529;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding-top: 1rem;
+}
+.driver-sidebar .nav-item {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  color: #adb5bd;
+  text-decoration: none;
+}
+.driver-sidebar .nav-item.active {
+  background: #343a40;
+  color: #fff;
+}
+.driver-sidebar .nav-item .icon {
+  margin-right: 0.5rem;
+  font-size: 1.2rem;
+}
